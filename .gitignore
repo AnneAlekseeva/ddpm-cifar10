@@ -47,3 +47,7 @@ experiments/logs/
 # Generated outputs
 reports/figures/
 reports/tables/
+
+# Data
+data/
+notebooks/data/
