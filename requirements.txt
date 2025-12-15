@@ -1,0 +1,25 @@
+# Core dependencies (CUDA 12.1)
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+
+# Data & math
+numpy==1.26.4
+pandas==2.2.2
+Pillow==10.3.0
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Training, logging & metrics
+tqdm==4.66.4
+tensorboard==2.17.0
+pyyaml==6.0.2
+
+# Dev & testing
+black==24.3.0
+ruff==0.4.8
+pytest==8.2.2
+
+# UI
+gradio==3.50.2
+huggingface_hub==0.19.4

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environment
+venv/
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Build / cache
+*.egg-info/
+dist/
+build/
+.cache/
+logs/
+runs/
+checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports
+reports/figures/
+reports/tables/
+
+# IDE
+.vscode/
+.idea/
+
+# DDPM / ML artifacts
+*.pt
+*.pth
+
+# Experiments
+experiments/checkpoints/
+experiments/logs/
+
+# Generated outputs
+reports/figures/
+reports/tables/

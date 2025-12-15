@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# Настройки Black
+[tool.black]
+line-length = 88
+target-version = ["py39"]
+skip-string-normalization = true
+exclude = '''
+(
+    /(
+        \.git
+        | \.venv
+        | build
+        | dist
+        | __pycache__
+    )/
+)
+'''
+
+# Настройки Ruff (новый синтаксис)
+[tool.ruff]
+# Какие директории анализировать
+src = ["src"]
+
+# Конфигурация линтера (новая структура)
+[tool.ruff.lint]
+select = ["E", "F", "I"]   # E: ошибки PEP8, F: ошибки логики, I: импорт/формат
+ignore = []                # можно добавить исключения, если нужно что-то пропустить
+fixable = ["I"]            # разрешаем Ruff автоисправлять импорты
+unfixable = []
+
+# Настройки сортировки импортов (isort-подобные)
+[tool.ruff.lint.isort]
+combine-as-imports = true
+known-first-party = ["src"]
+force-single-line = false
+lines-after-imports = 2

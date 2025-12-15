@@ -1,0 +1,40 @@
+# Диффузия
+T: 1000
+beta_schedule: "cosine"   # ["linear", "cosine"]
+beta_start: 1.0e-4        # для linear
+beta_end: 0.02            # для linear
+
+# Данные
+data_dir: "./data"
+img_size: 32              # 32 или 16 (мини-режим)
+mini_mode: false          # если true -> 16x16 даунскейл
+batch_size: 128
+num_workers: 2
+val_split: 0.1
+
+# Модель
+model:
+  base_channels: 64
+  channel_mults: [1, 2, 2, 2]
+  attn_resolutions: [16]  # self-attention на 16x16
+  dropout: 0.1
+
+# Обучение
+optimizer:
+  lr: 2.0e-4
+  weight_decay: 0.0
+
+ema:
+  use_ema: false
+  decay: 0.9999
+
+# Воспроизводимость
+seed: 42
+device: "cpu"  # "cuda" или "cpu"
+
+# Выключение обучения
+early_stopping:
+  enabled: true
+  min_epoch: 50
+  patience: 20
+  min_delta: 0.0001
